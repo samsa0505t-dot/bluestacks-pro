@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BLUESTACKS 5 PRO PACK — DoverenZms</title>
+    <style>
+        :root {
+            --bg: #050811;
+            --card: rgba(15, 23, 42, 0.92);
+            --accent: #38bdf8;
+            --gold: #fbbf24;
+            --green: #34d399;
+            --red: #f87171;
+            --text: #f8fafc;
+            --muted: #94a3b8;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+        body { background-color: var(--bg); color: var(--text); line-height: 1.65; padding: 18px; position: relative; overflow-x: hidden; }
+        .watermark-bg {
+            position: fixed; top: -50%; left: -50%; width: 200%; height: 200%;
+            pointer-events: none; z-index: 0; display: flex; flex-wrap: wrap;
+            justify-content: space-around; align-content: space-around;
+            transform: rotate(-26deg); opacity: 0.14; user-select: none;
+        }
+        .watermark-bg span {
+            font-size: 26px; font-weight: 900; letter-spacing: 3px;
+            background: linear-gradient(90deg, #38bdf8, #fbbf24);
+            -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+            padding: 38px 48px; white-space: nowrap;
+        }
+        .container { max-width: 780px; margin: 0 auto; position: relative; z-index: 1; }
+        header {
+            text-align: center; padding: 40px 20px;
+            background: linear-gradient(145deg, rgba(17, 34, 64, 0.96), rgba(9, 14, 28, 0.96));
+            border: 1px solid #1e3a6e; border-radius: 18px; margin-bottom: 24px;
+            box-shadow: 0 12px 40px rgba(56, 189, 248, 0.25);
+        }
+        .badge {
+            display: inline-block; background: rgba(56, 189, 248, 0.16); color: var(--accent);
+            border: 1px solid var(--accent); padding: 5px 16px; border-radius: 20px;
+            font-size: 13px; font-weight: 800; letter-spacing: 1.5px; margin-bottom: 14px;
+        }
+        h1 { font-size: 28px; font-weight: 900; margin-bottom: 10px; }
+        h1 span { color: var(--gold); }
+        header p { color: #cbd5e1; font-size: 15px; }
+        .card { background: var(--card); border: 1px solid #1e293b; border-radius: 16px; padding: 22px; margin-bottom: 20px; backdrop-filter: blur(6px); }
+        .step-num { color: var(--gold); font-weight: 800; font-size: 13px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px; }
+        h2 { font-size: 20px; margin-bottom: 14px; color: #fff; }
+        h3 { font-size: 16px; margin: 16px 0 10px; color: var(--accent); border-bottom: 1px solid #1e293b; padding-bottom: 6px; }
+        ul, ol { padding-left: 20px; margin-bottom: 12px; }
+        li { margin-bottom: 10px; color: #e2e8f0; font-size: 15px; }
+        strong { color: #fff; }
+        .ui-mock { background: #090e1a; border: 1px solid #263859; border-radius: 12px; padding: 14px; margin: 12px 0 16px; }
+        .ui-mock-title { font-size: 11px; text-transform: uppercase; color: var(--muted); letter-spacing: 1px; margin-bottom: 10px; }
+        .ui-row { display: flex; justify-content: space-between; align-items: center; background: #11192c; padding: 10px 14px; border-radius: 8px; margin-bottom: 8px; border: 1px solid #1e2d4a; gap: 10px; }
+        .ui-row:last-child { margin-bottom: 0; }
+        .ui-row span { font-size: 14px; font-weight: 600; color: #f8fafc; }
+        .ui-row small { display: block; font-size: 11px; color: var(--muted); font-weight: 400; }
+        .val-green { background: rgba(52, 211, 153, 0.16); color: var(--green); border: 1px solid var(--green); padding: 4px 10px; border-radius: 6px; font-size: 12px; font-weight: 700; white-space: nowrap; }
+        .val-red { background: rgba(248, 113, 113, 0.16); color: var(--red); border: 1px solid var(--red); padding: 4px 10px; border-radius: 6px; font-size: 12px; font-weight: 700; white-space: nowrap; }
+        .code-pill { background: #090e1a; border: 1px solid #334155; color: var(--accent); font-family: monospace; padding: 2px 8px; border-radius: 5px; font-size: 13px; }
+        .warn { background: rgba(251, 191, 36, 0.12); border: 1px solid rgba(251, 191, 36, 0.4); padding: 15px; border-radius: 12px; font-size: 14px; color: #fef08a; margin-top: 14px; }
+        footer { text-align: center; padding: 26px 16px; color: var(--muted); font-size: 14px; }
+        footer b { color: var(--gold); font-size: 16px; }
+    </style>
+</head>
+<body>
+<div class="watermark-bg" id="wm"></div>
+
+<div class="container">
+    <header>
+        <div class="badge">FUNPAY • DoverenZms</div>
+        <h1>BLUESTACKS 5 PRO: <span>240 FPS + СЕНСА КАК В CS</span></h1>
+        <p>Пошаговая киберспортивная настройка эмулятора и Windows от <b>DoverenZms</b></p>
+    </header>
+
+    <div class="card">
+        <div class="step-num">Этап 01 • Подготовка эмулятора</div>
+        <h2>Правильная версия и анлок 240 FPS</h2>
+        <ol>
+            <li><strong>Важно про версию:</strong> Убедись, что запущен именно <strong>BlueStacks 5 (Android Pie 64-bit)</strong>. Проверить и создать такое окно можно через ярлык <i>BlueStacks Multi-Instance Manager</i> на рабочем столе (кнопка «Окно» → «Новое окно» → выбрать <strong>Pie 64-bit</strong>).</li>
+            <li>Нажми на значок <strong>Шестеренки (Настройки)</strong> в правом нижнем углу эмулятора, открой вкладку <strong>«Производительность»</strong> и выставь всё строго как на схеме:</li>
+        </ol>
+
+        <div class="ui-mock">
+            <div class="ui-mock-title">⚙️ Схема: Настройки BlueStacks → Производительность</div>
+            <div class="ui-row">
+                <div><span>Выделение CPU</span><small>Выбери 4 ядра (если у ПК всего 4 ядра — ставь 2 ядра)</small></div>
+                <div class="val-green">Высокая (4 ядра)</div>
+            </div>
+            <div class="ui-row">
+                <div><span>Выделение памяти (ОЗУ)</span><small>Оптимальный объем для стабильности без вылетов</small></div>
+                <div class="val-green">Повышенная (4 ГБ)</div>
+            </div>
+            <div class="ui-row">
+                <div><span>Режим производительности</span><small>Отключает экономию энергии внутри эмулятора</small></div>
+                <div class="val-green">Высокая произв-ть</div>
+            </div>
+            <div class="ui-row">
+                <div><span>Активировать высокую частоту кадров</span><small>Включи тумблер и сдвинь ползунок FPS вправо</small></div>
+                <div class="val-green">ВКЛ → 240 FPS</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="step-num">Этап 02 • Графика и Профиль</div>
+        <h2>Снятие скрытого лока 60 FPS в игре</h2>
+        <ol>
+            <li>В настройках BlueStacks открой вкладку <strong>«Телефон»</strong> → в списке «Выберите профиль» поставь <strong>ASUS ROG Phone 2</strong> (именно этот профиль открывает 120–240 FPS в Standoff 2) → нажми <strong>Сохранить</strong>.</li>
+            <li>Перейди во вкладку <strong>«Графика»</strong> и выставь параметры как на схеме ниже:</li>
+        </ol>
+
+        <div class="ui-mock">
+            <div class="ui-mock-title">🖥️ Схема: Настройки BlueStacks → Графика</div>
+            <div class="ui-row">
+                <div><span>Графический движок</span><small>Минимальная задержка кадра</small></div>
+                <div class="val-green">Производительность</div>
+            </div>
+            <div class="ui-row">
+                <div><span>Графический рендерер</span><small>Для карт NVIDIA и AMD (если будут баги текстур — поставь DirectX)</small></div>
+                <div class="val-green">OpenGL</div>
+            </div>
+            <div class="ui-row">
+                <div><span>Текстуры ASTC (Бета)</span><small>Разгружает процессор за счет видеокарты</small></div>
+                <div class="val-green">Аппаратное декодирование</div>
+            </div>
+        </div>
+    </div>
+    <div class="card">
+        <div class="step-num">Этап 03 • Стрельба без срывов</div>
+        <h2>Сенса как в CS (Убираем плавающую мышь)</h2>
+        
+        <h3>1. Отключаем скрытое ускорение мыши в Windows</h3>
+        <ol>
+            <li>Нажми клавиши <strong>Win + R</strong> на клавиатуре, впиши <span class="code-pill">main.cpl</span> и нажми Enter.</li>
+            <li>В открывшемся окне перейди во вкладку <strong>«Параметры указателя»</strong> и сделай как на схеме:</li>
+        </ol>
+        <div class="ui-mock">
+            <div class="ui-mock-title">🖱️ Схема: Свойства мыши Windows → Параметры указателя</div>
+            <div class="ui-row">
+                <div><span>Скорость движения указателя</span><small>Ровно посередине (6-е деление из 11)</small></div>
+                <div class="val-green">По центру (6/11)</div>
+            </div>
+            <div class="ui-row">
+                <div><span>Включить повышенную точность установки указателя</span><small>Обязательно СНЯТЬ галочку — это акселерация мыши</small></div>
+                <div class="val-red">☐ Снять галочку</div>
+            </div>
+        </div>
+
+        <h3>2. Настраиваем прицел внутри BlueStacks</h3>
+        <ol>
+            <li>Зайди в Standoff 2 → на правой боковой панели BlueStacks нажми на иконку <strong>Клавиатуры (Игровое управление)</strong> → <strong>Открыть редактор управления</strong>.</li>
+            <li>Найди на экране значок <strong>Прицела (F1)</strong> и нажми по нему <strong>правой кнопкой мыши</strong>, чтобы открыть тонкие настройки:</li>
+        </ol>
+        <div class="ui-mock">
+            <div class="ui-mock-title">🎯 Схема: Редактор управления → Настройки прицела (F1)</div>
+            <div class="ui-row">
+                <div><span>Чувствительность мыши X (горизонталь)</span><small>Для 800 DPI (если у тебя 400 DPI — ставь 2.20)</small></div>
+                <div class="val-green">1.15 – 1.30</div>
+            </div>
+            <div class="ui-row">
+                <div><span>Чувствительность мыши Y (вертикаль)</span><small>Делает зажим в точку без резкого увода вверх</small></div>
+                <div class="val-green">0.65 – 0.75</div>
+            </div>
+            <div class="ui-row">
+                <div><span>Подстройка (Tweaks)</span><small>Убирает залипание и микрорывки курсора</small></div>
+                <div class="val-green">16450 (или 21058)</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="step-num">Этап 04 • Финальный буст ПК</div>
+        <h2>Что включить в Windows и самой игре</h2>
+        <ul>
+            <li><strong>В игре Standoff 2:</strong> Поставь целевую частоту кадров <strong>120 или 144 FPS</strong> (под герцовку твоего монитора), шейдеры и эффекты — на <strong>Очень низкое</strong>, сглаживание — <strong>Откл</strong>.</li>
+            <li><strong>Схема питания ПК:</strong> Нажми <strong>Win + R</strong> → впиши <span class="code-pill">powercfg.cpl</span> → выбери <strong>«Высокая производительность»</strong>.</li>
+            <li><strong>Приоритет ярлыка:</strong> Нажми правой кнопкой по ярлыку <i>BlueStacks 5</i> → <strong>Свойства → Совместимость</strong> → поставь галочку <strong>«Отключить оптимизацию во весь экран»</strong>.</li>
+        </ul>
+        <div class="warn">⚠️ <b>Если FPS всё равно ниже 60:</b> Проверь в «Диспетчере задач» Windows (вкладка <i>Производительность → ЦП</i>), что пункт <b>«Виртуализация»</b> имеет статус <b>«Включено»</b>. Если она отключена — включи её в BIOS (Intel VT-x или AMD SVM), это сразу удвоит FPS.</div>
+    </div>
+
+    <footer>
+        Эксклюзивный ПК-гайд от магазина <b>DoverenZms</b> (FunPay).<br>
+        Спасибо за покупку! Не забудь подтвердить заказ и оставить 5 ⭐
+    </footer>
+</div>
+
+<script>
+    const wm = document.getElementById('wm');
+    for (let i = 0; i < 65; i++) {
+        const span = document.createElement('span');
+        span.textContent = 'FUNPAY • DoverenZms';
+        wm.appendChild(span);
+    }
+</script>
+</body>
+</html>
